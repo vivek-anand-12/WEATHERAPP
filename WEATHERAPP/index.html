@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather App PRO — Realistic Animations</title>
+
+  <!-- Font Awesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <!-- Canvas overlay for realistic particles -->
+    <canvas id="weatherCanvas"></canvas>
+
+    <div class="container">
+      <header class="top-row">
+        <h1>Weather PRO</h1>
+      </header>
+
+      <div class="controls">
+        <div class="search-box">
+          <input type="text" id="cityInput" placeholder="Search city..." />
+          <button id="searchBtn"><i class="fa fa-search"></i></button>
+          <button id="locBtn" title="Use my location"><i class="fa-solid fa-location-crosshairs"></i></button>
+        </div>
+
+        <div class="history" id="historyBox">
+          <span class="history-title">Recent:</span>
+          <div id="historyList"></div>
+          <button id="clearHistory" class="clear-history" title="Clear history"><i class="fa-solid fa-trash"></i></button>
+        </div>
+      </div>
+
+      <p id="error" class="error"></p>
+
+      <main>
+        <section id="weatherBox" class="weather-card" style="display:none;">
+          <div class="city-row">
+            <h2 id="cityName"></h2>
+            <img id="weatherIcon" alt="weather icon" class="icon">
+          </div>
+
+          <div class="temp-row">
+            <h1 id="temperature"></h1>
+            <p id="condition" class="cap"></p>
+          </div>
+
+          <div class="meta-row">
+            <div><i class="fa-solid fa-droplet"></i> <span id="humidity"></span></div>
+            <div><i class="fa-solid fa-wind"></i> <span id="windSpeed"></span></div>
+          </div>
+        </section>
+
+        <section id="forecastBox" class="forecast"></section>
+      </main>
+
+      <footer class="footer">Built with OpenWeatherMap • PRO Animations</footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
